@@ -1,0 +1,333 @@
+1:"$Sreact.fragment"
+3:I[3719,["408","static/chunks/408-464634266c54e89f.js","874","static/chunks/874-6cc630662f3664af.js","848","static/chunks/848-424f17985fc6f3ec.js","177","static/chunks/app/layout-a7bbb7784836c2bb.js"],"ThemeProvider"]
+4:I[310,["408","static/chunks/408-464634266c54e89f.js","874","static/chunks/874-6cc630662f3664af.js","848","static/chunks/848-424f17985fc6f3ec.js","177","static/chunks/app/layout-a7bbb7784836c2bb.js"],"LocaleProvider"]
+5:I[4574,["408","static/chunks/408-464634266c54e89f.js","874","static/chunks/874-6cc630662f3664af.js","848","static/chunks/848-424f17985fc6f3ec.js","177","static/chunks/app/layout-a7bbb7784836c2bb.js"],"default"]
+6:I[7555,[],""]
+7:I[1295,[],""]
+8:I[2548,["408","static/chunks/408-464634266c54e89f.js","874","static/chunks/874-6cc630662f3664af.js","848","static/chunks/848-424f17985fc6f3ec.js","177","static/chunks/app/layout-a7bbb7784836c2bb.js"],"default"]
+a:I[9665,[],"MetadataBoundary"]
+c:I[9665,[],"OutletBoundary"]
+f:I[4911,[],"AsyncMetadataOutlet"]
+11:I[9665,[],"ViewportBoundary"]
+13:I[6614,[],""]
+:HL["/_next/static/css/0809981aeedf9790.css","style"]
+2:T5d7,
+    try {
+      const cfg = {"enabled":true,"locales":["en","zh"],"defaultLocale":"en","mode":"auto","fixedLocale":"en","persist":true,"switcher":true,"labels":{"en":"English","zh":"中文"}};
+      const storageKey = 'locale-storage';
+      const normalize = (value) => typeof value === 'string' ? value.trim().replace('_', '-').toLowerCase() : '';
+      const matchLocale = (candidate) => {
+        const normalized = normalize(candidate);
+        if (!normalized) return null;
+        if (cfg.locales.includes(normalized)) return normalized;
+        const language = normalized.split('-')[0];
+        if (cfg.locales.includes(language)) return language;
+        return null;
+      };
+
+      let resolved = null;
+
+      if (!cfg.enabled) {
+        resolved = cfg.defaultLocale;
+      } else if (cfg.persist) {
+        resolved = matchLocale(localStorage.getItem(storageKey));
+      }
+
+      if (!resolved) {
+        if (cfg.mode === 'fixed') {
+          resolved = cfg.fixedLocale;
+        } else {
+          resolved = matchLocale(navigator.language);
+        }
+      }
+
+      if (!resolved) {
+        resolved = cfg.defaultLocale;
+      }
+
+      const root = document.documentElement;
+      root.lang = resolved;
+      root.setAttribute('data-locale', resolved);
+
+      if (cfg.persist) {
+        localStorage.setItem(storageKey, resolved);
+      }
+    } catch (e) {
+      const root = document.documentElement;
+      root.lang = 'en';
+      root.setAttribute('data-locale', 'en');
+    }
+  0:{"P":null,"b":"w39bnozLGfBgjj_15sUlP","p":"","c":["","writing","llm-knowledge",""],"i":false,"f":[[["",{"children":["writing",{"children":[["slug","llm-knowledge","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0809981aeedf9790.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"scroll-smooth","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","href":"/favicon.svg","type":"image/svg+xml"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n              try {\n                const theme = localStorage.getItem('theme-storage');\n                const parsed = theme ? JSON.parse(theme) : null;\n                const setting = parsed?.state?.theme || 'system';\n                const prefersDark = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;\n                const effective = setting === 'dark' ? 'dark' : (setting === 'light' ? 'light' : (prefersDark ? 'dark' : 'light'));\n                var root = document.documentElement;\n                root.classList.add(effective);\n                root.setAttribute('data-theme', effective);\n              } catch (e) {\n                var root = document.documentElement;\n                root.classList.add('light');\n                root.setAttribute('data-theme', 'light');\n              }\n            "}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]]}],["$","body",null,{"className":"font-sans antialiased","children":["$","$L3",null,{"children":["$","$L4",null,{"config":{"enabled":true,"locales":["en","zh"],"defaultLocale":"en","mode":"auto","fixedLocale":"en","persist":true,"switcher":true,"labels":{"en":"English","zh":"中文"}},"children":[["$","$L5",null,{"items":[{"title":"Home","type":"page","target":"about","href":"/"},{"title":"Research","type":"page","target":"research","href":"/research/"},{"title":"Projects","type":"page","target":"projects","href":"/projects/"},{"title":"Writing","type":"page","target":"writing","href":"/writing/"},{"title":"About","type":"page","target":"about-me","href":"/about-me/"},{"title":"CV","type":"page","target":"cv","href":"/cv/"}],"siteTitle":"Fengyuan Shi","enableOnePageMode":false,"i18n":"$0:f:0:1:1:props:children:1:props:children:1:props:children:props:children:props:config","itemsByLocale":{"en":[{"title":"Home","type":"page","target":"about","href":"/"},{"title":"Research","type":"page","target":"research","href":"/research/"},{"title":"Projects","type":"page","target":"projects","href":"/projects/"},{"title":"Writing","type":"page","target":"writing","href":"/writing/"},{"title":"About","type":"page","target":"about-me","href":"/about-me/"},{"title":"CV","type":"page","target":"cv","href":"/cv/"}],"zh":[{"title":"首页","type":"page","target":"about","href":"/"},{"title":"研究","type":"page","target":"research","href":"/research/"},{"title":"项目","type":"page","target":"projects","href":"/projects/"},{"title":"写作","type":"page","target":"writing","href":"/writing/"},{"title":"关于我","type":"page","target":"about-me","href":"/about-me/"},{"title":"简历","type":"page","target":"cv","href":"/cv/"}]},"siteTitleByLocale":{"en":"Fengyuan Shi","zh":"史峰源"}}],["$","main",null,{"className":"min-h-screen pt-16 lg:pt-20","children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L8",null,{"lastUpdated":"December 9, 2026","lastUpdatedByLocale":{"en":"December 9, 2026","zh":"2026 年 12 月 9 日"},"defaultLocale":"en"}]]}]}]}]]}]]}],{"children":["writing",["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","llm-knowledge","d"],["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L9",["$","$La",null,{"children":"$Lb"}],null,["$","$Lc",null,{"children":["$Ld","$Le",["$","$Lf",null,{"promise":"$@10"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","wjBQzg2Uz4055DfXxuxYk",{"children":[["$","$L11",null,{"children":"$L12"}],null]}],null]}],false]],"m":"$undefined","G":["$13","$undefined"],"s":false,"S":true}
+14:"$Sreact.suspense"
+15:I[4911,[],"AsyncMetadata"]
+17:I[4059,["408","static/chunks/408-464634266c54e89f.js","486","static/chunks/486-d2ce1eaba6fd711e.js","851","static/chunks/app/writing/%5Bslug%5D/page-4bdcf99898ccfa77.js"],"default"]
+b:["$","$14",null,{"fallback":null,"children":["$","$L15",null,{"promise":"$@16"}]}]
+18:T27eb,## Overview
+
+- [Stanford CS336 · Language Modeling from Scratch](https://cs336.stanford.edu/)
+- [CS336 · References](https://github.com/stanford-cs336/lectures/blob/main/references.py)
+- [Language Models are Few-Shot Learners](https://arxiv.org/abs/2005.14165)
+
+### Scaling Laws
+
+- [Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361)
+- [Training Compute-Optimal Large Language Models](https://arxiv.org/abs/2203.15556)
+- [Language models scale reliably with over-training and on downstream tasks](https://arxiv.org/abs/2403.08540)
+
+### The Bitter Lesson
+
+- [The Bitter Lesson](https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf)
+
+## Model Architectures
+
+### Tokenization
+
+- [Neural Machine Translation of Rare Words with Subword Units](https://aclanthology.org/P16-1162/)
+- [minbpe](https://github.com/karpathy/minbpe)
+- [SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing](https://arxiv.org/abs/1808.06226)
+
+### Transformer
+
+- [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/)
+- [Attention Is All You Need](https://arxiv.org/abs/1706.03762)
+- [The Annotated Transformer](https://nlp.seas.harvard.edu/annotated-transformer/)
+
+#### Layer
+
+- [On Layer Normalization in the Transformer Architecture](https://arxiv.org/abs/2002.04745)
+- [Root Mean Square Layer Normalization](https://arxiv.org/abs/1910.07467)
+- [Transformer Feed-Forward Layers Are Key-Value Memories](https://arxiv.org/abs/2012.14913)
+
+#### Activations
+
+- [GLU Variants Improve Transformer](https://arxiv.org/abs/2002.05202)
+
+#### Attention
+
+- [RoFormer](https://arxiv.org/abs/2104.09864)
+- [GQA](https://arxiv.org/abs/2305.13245)
+
+### Hyperparameters
+
+- [Tensor Programs V · Zero-Shot Hyperparameter Transfer](https://arxiv.org/abs/2203.03466)
+- [Deep Learning Tuning Playbook](https://github.com/google-research/tuning_playbook)
+
+### Mixture of Experts
+
+- [Switch Transformers](https://arxiv.org/abs/2101.03961)
+- [DeepSeek-V3 Technical Report](https://arxiv.org/abs/2412.19437)
+- [Mixture of Experts Explained](https://huggingface.co/blog/moe)
+
+### State Space Models
+
+- [Mamba: Linear-Time Sequence Modeling with Selective State Spaces](https://arxiv.org/abs/2312.00752)
+- [Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality](https://arxiv.org/abs/2405.21060)
+
+### Interpretability
+
+- [A Mathematical Framework for Transformer Circuits](https://transformer-circuits.pub/2021/framework/index.html)
+
+## Data
+
+### Raw Sources
+
+- [Common Crawl · Get Started](https://commoncrawl.org/get-started)
+- [Dolma](https://arxiv.org/abs/2402.00159)
+- [The Pile: An 800GB Dataset of Diverse Text for Language Modeling](https://arxiv.org/abs/2101.00027)
+
+### Copyright & Licenses
+
+- [The Data Provenance Initiative](https://arxiv.org/abs/2310.16787)
+- [Documenting Large Webtext Corpora: A Case Study on the Colossal Clean Crawled Corpus](https://arxiv.org/abs/2104.08758)
+
+### Data Processing
+
+#### Pipeline
+
+- [FineWeb](https://huggingface.co/spaces/HuggingFaceFW/blogpost-fineweb-v1)
+- [The RefinedWeb Dataset for Falcon LLM: Outperforming Curated Corpora with Web Data, and Web Data Only](https://arxiv.org/abs/2306.01116)
+
+#### Transformation
+
+- [Trafilatura](https://aclanthology.org/2021.acl-demo.15/)
+- [olmOCR: Unlocking Trillions of Tokens in PDFs with Vision Language Models](https://arxiv.org/abs/2502.18443)
+
+#### Filtering
+
+- [DataComp-LM](https://arxiv.org/abs/2406.11794)
+- [CCNet: Extracting High Quality Monolingual Datasets from Web Crawl Data](https://arxiv.org/abs/1911.00359)
+
+#### Deduplication
+
+- [Deduplicating Training Data Makes Language Models Better](https://arxiv.org/abs/2107.06499)
+
+#### Mixing
+
+- [DoReMi](https://arxiv.org/abs/2305.10429)
+- [RegMix](https://arxiv.org/abs/2407.01492)
+
+### Synthetic Data
+
+- [TinyStories: How Small Can Language Models Be and Still Speak Coherent English?](https://arxiv.org/abs/2305.07759)
+- [Textbooks Are All You Need](https://arxiv.org/abs/2306.11644)
+
+### Post-Training Data
+
+- [UltraFeedback](https://arxiv.org/abs/2310.01377)
+- [Tülu 3](https://arxiv.org/abs/2411.15124)
+- [LIMA: Less Is More for Alignment](https://arxiv.org/abs/2305.11206)
+
+## Training
+
+### Pre-Training
+
+- [The Smol Training Playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook)
+- [The Llama 3 Herd of Models](https://arxiv.org/abs/2407.21783)
+
+### Optimizer & Training Stability
+
+- [Decoupled Weight Decay Regularization](https://arxiv.org/abs/1711.05101)
+- [Mixed Precision Training](https://arxiv.org/abs/1710.03740)
+- [Muon: An Optimizer for Hidden Layers in Neural Networks](https://kellerjordan.github.io/posts/muon/)
+
+### Mid-Training
+
+- [2 OLMo 2 Furious](https://arxiv.org/abs/2501.00656)
+- [Olmo 3](https://arxiv.org/abs/2512.13961)
+
+### Post-Training
+
+- [Training Language Models to Follow Instructions with Human Feedback](https://arxiv.org/abs/2203.02155)
+- [Direct Preference Optimization](https://arxiv.org/abs/2305.18290)
+- [DeepSeek-R1](https://arxiv.org/abs/2501.12948)
+- [On-Policy Distillation](https://thinkingmachines.ai/blog/on-policy-distillation/)
+
+### Reasoning & Verification
+
+- [Let's Verify Step by Step](https://arxiv.org/abs/2305.20050)
+- [Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?](https://arxiv.org/abs/2504.13837)
+
+### Parameter-Efficient Fine-Tuning
+
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685)
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314)
+
+## AI Infra
+
+### GPUs and TPUs
+
+- [Making Deep Learning Go Brrrr From First Principles](https://horace.io/brrr_intro.html)
+- [How to Think About TPUs](https://jax-ml.github.io/scaling-book/tpus/)
+
+### Kernels
+
+- [Fused Softmax](https://triton-lang.org/main/getting-started/tutorials/02-fused-softmax.html)
+- [FlashAttention](https://arxiv.org/abs/2205.14135)
+- [FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning](https://arxiv.org/abs/2307.08691)
+
+### Parallelism
+
+- [The Ultra-Scale Playbook](https://huggingface.co/spaces/nanotron/ultrascale-playbook)
+- [ZeRO](https://arxiv.org/abs/1910.02054)
+- [Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM](https://arxiv.org/abs/2104.04473)
+
+## Inference
+
+### Landscape
+
+- [All About Transformer Inference](https://jax-ml.github.io/scaling-book/inference/)
+- [Defeating Nondeterminism in LLM Inference](https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/)
+
+### KV Cache & Serving
+
+- [Efficient Memory Management for Large Language Model Serving with PagedAttention](https://arxiv.org/abs/2309.06180)
+- [Fast and Expressive LLM Inference with RadixAttention and SGLang](https://lmsys.org/blog/2024-01-17-sglang/)
+
+### Quantization
+
+- [GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers](https://arxiv.org/abs/2210.17323)
+- [AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration](https://arxiv.org/abs/2306.00978)
+
+### Decoding & Test-Time Compute
+
+- [The Curious Case of Neural Text Degeneration](https://arxiv.org/abs/1904.09751)
+- [Scaling LLM Test-Time Compute Optimally](https://arxiv.org/abs/2408.03314)
+- [Fast Inference from Transformers via Speculative Decoding](https://arxiv.org/abs/2211.17192)
+
+## Evaluation
+
+### Evaluation Methods & Contamination
+
+- [Holistic Evaluation of Language Models](https://arxiv.org/abs/2211.09110)
+- [LiveBench: A Challenging, Contamination-Limited LLM Benchmark](https://arxiv.org/abs/2406.19314)
+
+### Perplexity
+
+- [Perplexity of Fixed-Length Models](https://huggingface.co/docs/transformers/perplexity)
+
+### Exam Benchmarks
+
+- [Measuring Massive Multitask Language Understanding](https://arxiv.org/abs/2009.03300)
+- [GPQA](https://arxiv.org/abs/2311.12022)
+
+### Chat Benchmarks
+
+- [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685)
+
+### Agentic Benchmarks
+
+- [SWE-bench](https://arxiv.org/abs/2310.06770)
+- [OSWorld](https://arxiv.org/abs/2404.07972)
+- [Demystifying Evals for AI Agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)
+
+### Reasoning Benchmarks
+
+- [On the Measure of Intelligence](https://arxiv.org/abs/1911.01547)
+- [Measuring Mathematical Problem Solving with the MATH Dataset](https://arxiv.org/abs/2103.03874)
+
+### Safety Benchmarks
+
+- [XSTest](https://arxiv.org/abs/2308.01263)
+- [Towards Understanding Sycophancy in Language Models](https://arxiv.org/abs/2310.13548)
+
+## Multimodal
+
+### Vision-Language Models
+
+- [Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/abs/2103.00020)
+- [Visual Instruction Tuning](https://arxiv.org/abs/2304.08485)
+- [Qwen2-VL](https://arxiv.org/abs/2409.12191)
+
+### Audio & Speech
+
+- [Whisper · Robust Speech Recognition via Large-Scale Weak Supervision](https://arxiv.org/abs/2212.04356)
+- [Moshi](https://arxiv.org/abs/2410.00037)
+
+### Multimodal Benchmarks
+
+- [MMMU: A Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI](https://arxiv.org/abs/2311.16502)
+
+## Actual Use
+
+### Retrieval & Context
+
+- [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401)
+- [Lost in the Middle](https://arxiv.org/abs/2307.03172)
+- [Effective Context Engineering for AI Agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
+
+### Agent
+
+- [Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents)
+- [ReAct](https://arxiv.org/abs/2210.03629)
+- [LLM Powered Autonomous Agents](https://lilianweng.github.io/posts/2023-06-23-agent/)
+
+### AI for Science
+
+- [FunSearch](https://deepmind.google/blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models/)
+- [AlphaGeometry](https://deepmind.google/blog/alphageometry-an-olympiad-level-ai-system-for-geometry/)
+- [AlphaEvolve: A Gemini-Powered Coding Agent for Designing Advanced Algorithms](https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/)9:["$","article",null,{"lang":"zh","className":"mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8","children":["$","$L17",null,{"config":{"type":"text","title":"LLM Knowledge List","source":"articles/llm-knowledge.md"},"content":"$18","relatedArticle":{"title":"My LLM Benchmark","href":"/writing/my-llm-benchmark/"}}]}]
+e:null
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+d:null
+16:{"metadata":[["$","title","0",{"children":"LLM Knowledge List | Fengyuan Shi"}],["$","meta","1",{"name":"description","content":"Personal homepage of Fengyuan Shi, an AI undergraduate at Nankai University."}],["$","meta","2",{"name":"author","content":"Fengyuan Shi · 史峰源"}],["$","meta","3",{"name":"keywords","content":"Fengyuan Shi · 史峰源,Deep learning,Research,School of Artificial Intelligence, Nankai University"}],["$","meta","4",{"name":"creator","content":"Fengyuan Shi · 史峰源"}],["$","meta","5",{"name":"publisher","content":"Fengyuan Shi · 史峰源"}],["$","meta","6",{"property":"og:title","content":"Fengyuan Shi"}],["$","meta","7",{"property":"og:description","content":"Personal homepage of Fengyuan Shi, an AI undergraduate at Nankai University."}],["$","meta","8",{"property":"og:site_name","content":"Fengyuan Shi · 史峰源's Academic Website"}],["$","meta","9",{"property":"og:locale","content":"en_US"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary"}],["$","meta","12",{"name":"twitter:title","content":"Fengyuan Shi"}],["$","meta","13",{"name":"twitter:description","content":"Personal homepage of Fengyuan Shi, an AI undergraduate at Nankai University."}],["$","link","14",{"rel":"icon","href":"/favicon.svg"}]],"error":null,"digest":"$undefined"}
+10:{"metadata":"$16:metadata","error":null,"digest":"$undefined"}
